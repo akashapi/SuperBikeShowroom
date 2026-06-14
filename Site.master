@@ -1,0 +1,61 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Site.master.cs" Inherits="SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akku Superbikes</title>
+    <link rel="stylesheet" href="Styles/main.css" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body>
+    <form id="Form1" runat="server">
+        <header class="site-header">
+            <div class="container header-inner">
+                <a href="Default.aspx" class="logo">
+                    <span class="logo-icon">&#9889;</span>
+                    <span class="logo-text">AKKU<small>SUPERBIKES</small></span>
+                </a>
+                <nav class="site-nav">
+                    <a href="Default.aspx">Home</a>
+                    <a href="Bikes.aspx">Our Bikes</a>
+                    <a href="BookTestDrive.aspx">Test Drive</a>
+                    <a href="About.aspx">About</a>
+                    <a href="Contact.aspx">Contact</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+    </main>
+
+        <footer class="site-footer">
+            <div class="container footer-grid">
+                <div>
+                    <h3 style="color: #fff;">&#9889; Akku Superbikes</h3>
+                    <p>India's premier destination for high-performance motorcycles.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <a href="Default.aspx">Home</a><br />
+                    <a href="Bikes.aspx">Our Bikes</a><br />
+                    <a href="BookTestDrive.aspx">Test Drive</a><br />
+                    <a href="Contact.aspx">Contact</a>
+                </div>
+                <div>
+                    <h4>Contact Us</h4>
+                    <p>Plot 45, Sector-4, Bokaro - 827001</p>
+                    <p>Phone: +91 82524 92074</p>
+                    <p>Email: ak4786289@gmail.com</p>
+                    <p>Mon-Sat: 9:00 AM - 7:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Akku Superbikes. All rights reserved.</p>
+            </div>
+        </footer>
+    </form>
+</body>
+</html>
